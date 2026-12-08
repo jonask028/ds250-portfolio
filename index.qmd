@@ -1,0 +1,15 @@
+---
+title: "Jonas Kennedy"
+subtitle: "Lead Software Engineer"
+---
+
+```{=html}
+<div class="resume-actions">
+  <a class="btn btn-primary" href="resume.pdf">Open résumé PDF</a>
+  <a class="btn btn-outline-secondary" href="resume.pdf" download="Jonas Kennedy Resume.pdf">Download PDF</a>
+</div>
+
+<object class="resume-viewer" data="resume.pdf" type="application/pdf" aria-label="Jonas Kennedy’s résumé">
+  <p><a href="resume.pdf">Open the résumé PDF</a> to view it in your PDF reader.</p>
+</object>
+```

@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - resume.pdf
+
+website:
+  title: "Jonas Kennedy"
+  back-to-top-navigation: true
+  search: false
+  navbar:
+    background: primary
+    right:
+      - text: "Résumé"
+        href: index.qmd
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
